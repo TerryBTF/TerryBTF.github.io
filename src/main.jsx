@@ -16,7 +16,7 @@ import './styles.css'
 const projects = [
   {
     title: 'TeaMote: Gesture and Voice Ordering for a Tea-Making Robot Arm',
-    meta: 'Benelux Robotics Hackathon 2026 / Dec 2026',
+    meta: 'Benelux Robotics Hackathon 2026 / Audience Choice Award / Dec 2026',
     tag: 'Embodied Agent',
     icon: Bot,
     summary:
