@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
+  Bot,
   BrainCircuit,
   BriefcaseBusiness,
   Github,
@@ -13,6 +14,21 @@ import {
 import './styles.css'
 
 const projects = [
+  {
+    title: 'TeaMote: Gesture and Voice Ordering for a Tea-Making Robot Arm',
+    meta: 'Benelux Robotics Hackathon 2026 / Dec 2026',
+    tag: 'Embodied Agent',
+    icon: Bot,
+    summary:
+      'A hand gesture or a spoken order on an iPhone starts a Claude Code agent that checks the table through a camera, confirms the plan with the user, and drives an ElRobot arm to put tea into the mug.',
+    details: [
+      'Built the TeaMote phone web app: gesture and voice ordering, a confirm gate, an always-available STOP, and an EN / 中文 interface.',
+      'Connected a Claude Code agent (Claude Agent SDK) as the planner, with camera checks, an ask-to-confirm guardrail, and a pluggable arm-policy tool.',
+      'Teleop dataset of 69 episodes in LeRobot format; fine-tuned SmolVLA checkpoints were run on the real arm.',
+      'Produced the demo video and the poster.',
+    ],
+    detailsUrl: 'https://github.com/TerryBTF/teamote',
+  },
   {
     title: 'Radar-Camera 3D Object Detection',
     meta: 'TU Delft / Mar 2026',
